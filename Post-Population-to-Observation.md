@@ -1,6 +1,6 @@
 Pre-pop/Post population simple cases
 
-use query expression to Observation ( see GG examples )
+use query expression to Observation ( see [GG examples]() )
 
 look at how can populate the components and relateds too...
 

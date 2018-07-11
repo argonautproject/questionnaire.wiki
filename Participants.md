@@ -1,4 +1,4 @@
-If you are participating in the Argonaut Scheduling Virtual Connectathon, please add your name/organization here.
+If you are participating in the Argonaut Scheduling Virtual Connectathon, please add your name/organization and application and application endpoint here ( or instructions how to access endpoint ).
 
 ### Argonaut Scheduling Virtual Connectathon
 
